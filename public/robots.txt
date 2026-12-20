@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the sitemap domain to match your published Sports Check URL.
+Sitemap: /sitemap.xml

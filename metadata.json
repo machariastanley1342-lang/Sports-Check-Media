@@ -1,0 +1,6 @@
+{
+  "name": "Sports Check",
+  "description": "Live scores, standings, fixtures, and long-form editorial sports journalism across football, basketball, tennis, Formula 1, and athletics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
